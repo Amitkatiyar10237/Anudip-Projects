@@ -7,7 +7,6 @@ class Node:
         self.phone = phone
         self.next = None
 
-
 # Contact Book Class
 class ContactBook:
 
